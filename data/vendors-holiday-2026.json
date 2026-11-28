@@ -1,0 +1,344 @@
+{
+  "_how_to_edit": [
+    "This is the ONLY place vendor cards come from. /shop shows a vendor only when \"confirmed\" is true.",
+    "OPT-OUT (Katoya 2026-11-16): every vendor is featured unless they reply no thanks by Fri 11/20. When a vendor says no, set confirmed to false.",
+    "When a vendor says yes: set confirmed to true, check owner, blurb and links against their reply, and add any offer or pop-ups.",
+    "offer: null, or { \"text\": \"20% off sitewide\", \"code\": \"GOLDENHOUR\", \"ends\": \"2026-12-24\" }. code and ends are optional. An offer disappears by itself the day after ends.",
+    "popups: [], or a list of { \"date\": \"2026-12-05\", \"time\": \"11am to 4pm\", \"name\": \"Holiday market\", \"place\": \"Crossroads Bellevue\", \"url\": \"https://...\" }. Past dates hide themselves.",
+    "photo: { \"base\": \"/photos/holiday-2026/455A3606\" } uses the -800 and -1600 .webp/.jpg set. A vendor's own photo: { \"src\": \"/photos/holiday-2026/vendor-name.jpg\", \"credit\": \"Photo courtesy of ...\" }. No photo: null, and the logo shows instead.",
+    "links: type is site, store, instagram, linktree or booking. Tracking tags are added automatically, except to Instagram and Linktree. Set \"utm\": false on a link to skip them.",
+    "This file is public once uploaded. Keep notes neutral, and never put emails, phone numbers or addresses in it."
+  ],
+  "campaign": {
+    "name": "Shop Our Vendors 2026",
+    "launch": "2026-11-28",
+    "utm": "utm_source=goldenhourunboxed&utm_medium=holiday_guide&utm_campaign=shop_our_vendors_2026",
+    "defaultPhotoCredit": "Erik “Kaligraphy” Wilson, Co-Founder, Converge Media"
+  },
+  "vendors": [
+    {
+      "id": "abela",
+      "name": "Abela",
+      "owner": "Jacari Brown",
+      "blurb": "Small-batch home and body goods in signature scents, jarred and labeled by hand.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "store",
+          "label": "Shop online",
+          "url": "https://abelaessence.com/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3606",
+        "alt": "Abela's wooden shelf of jarred, labeled scents at Golden Hour Unboxed"
+      },
+      "logo": "/assets/abela-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "ahoy-aura-travels",
+      "name": "Ahoy Aura Travels",
+      "owner": "Bianca Davis",
+      "blurb": "Curated trips that help overworked professionals rest and find their joy again. A trip makes a big gift.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "site",
+          "label": "Plan a trip",
+          "url": "https://ahoyaura.com/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3498",
+        "alt": "Bianca Davis and a partner behind the Ahoy Aura Travels table of travel guides at Golden Hour Unboxed"
+      },
+      "logo": "/assets/ahoy-aura-travels-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "blessed-and-thankful",
+      "name": "Blessed and Thankful",
+      "owner": "Marlon Turner",
+      "blurb": "Inspirational apparel and gifts that remind you how far you have come.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "store",
+          "label": "Shop online",
+          "url": "https://www.blessedandthankful365.com/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3510",
+        "alt": "Two guests in the garden at Golden Hour Unboxed, one wearing a Blessed and Thankful tee"
+      },
+      "logo": "/assets/blessed-and-thankful-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "estique-boutique",
+      "name": "E'stique Boutique",
+      "owner": "Tamar Spann",
+      "blurb": "Eccentric trinkets, art and accessories, all for your spirit.",
+      "confirmed": true,
+      "links": [],
+      "photo": null,
+      "logo": "/assets/e-stique-boutique-logo.jpg",
+      "offer": null,
+      "popups": [],
+      "_note": "No public shop link on file. Ask for one in the reply. PHOTO NEEDED: Katoya wants a photo for every vendor who tabled; no E'stique frame in the local Converge set (82 frames). Ask Converge (Erik) for the full set, or use the photo E'stique sends."
+    },
+    {
+      "id": "jungle-jordan",
+      "name": "Jungle Jordan",
+      "owner": "Jordan Veasley",
+      "blurb": "Wildlife books, nature games and learning that get kids excited about animals.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "site",
+          "label": "Visit site",
+          "url": "https://www.junglejordan.com/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3673",
+        "alt": "Jungle Jordan being filmed by Converge Media in the garden at Golden Hour Unboxed",
+        "pos": "78% 40%"
+      },
+      "logo": "/assets/jungle-jordan-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "kays-paint-joint",
+      "name": "Kay's Paint Joint",
+      "owner": "Kay Burnett",
+      "blurb": "Bold original paintings, prints, stickers and coloring books.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "store",
+          "label": "Shop online",
+          "url": "https://www.kayspaintjoint.com/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3328",
+        "alt": "The artist behind Kay's Paint Joint with her colorful canvases at Golden Hour Unboxed"
+      },
+      "logo": "/assets/kay-s-paint-joint-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "lamecca-arts",
+      "name": "LaMecca Arts",
+      "owner": "LaMecca Bostwick",
+      "blurb": "Face and body art, henna and prints. Book a session for your holiday party.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "booking",
+          "label": "See the portfolio",
+          "url": "https://lamecca.my.canva.site/face-painting-portfolio"
+        }
+      ],
+      "photo": null,
+      "logo": "/assets/lamecca-arts-logo.png",
+      "offer": null,
+      "popups": [],
+      "_note": "Registered for 2026 but did not table on Aug 23. Portfolio link returned 404 on a 2026-11-16 check; confirm the link in the reply."
+    },
+    {
+      "id": "mela-gifts",
+      "name": "MELA Gifts",
+      "owner": "Mekdela Lombardo",
+      "blurb": "Gift baskets, silk scarves and Ethiopian goods, wrapped with love.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/melagiftsco"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3373",
+        "alt": "MELA Gifts table full of textiles, soaps and gift baskets at Golden Hour Unboxed"
+      },
+      "logo": "/assets/mela-gifts-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "mister-postman",
+      "name": "Mister Postman",
+      "owner": "Michael Peterson",
+      "blurb": "Posters, merch and marketing help for small businesses.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "site",
+          "label": "Visit site",
+          "url": "https://www.heymisterpostman.com/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3502",
+        "alt": "Mister Postman banner in the garden at Golden Hour Unboxed"
+      },
+      "logo": "/assets/mister-postman-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "noire-essentials-candle-co",
+      "name": "Noire Essentials Candle Co.",
+      "owner": "Chasidy Dey",
+      "blurb": "Candles, room sprays and home fragrance with a soulful, modern touch.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "store",
+          "label": "Shop online",
+          "url": "https://noireessentials.net/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3533",
+        "alt": "A Noire Essentials candle sale, a shopping bag handed across the table at Golden Hour Unboxed"
+      },
+      "logo": "/assets/noire-essentials-candle-co-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "swf-seasons-clothing",
+      "name": "SWF-Seasons Clothing",
+      "owner": "Jacquez Patterson",
+      "blurb": "Luxury streetwear and accessories for any day, any season.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "store",
+          "label": "Shop online",
+          "url": "https://allseasonlong.shop/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3537",
+        "alt": "The SWF-Seasons Clothing table with framed art and apparel at Golden Hour Unboxed"
+      },
+      "logo": "/assets/swf-seasons-clothing-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "tea-moss-shop",
+      "name": "TEA MOSS SHOP",
+      "owner": "Takiyah Miller",
+      "blurb": "Sea moss drinks and gels to refresh your soul.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "store",
+          "label": "Shop online",
+          "url": "https://www.teamossshop.com/"
+        }
+      ],
+      "photo": null,
+      "logo": "/assets/tea-moss-shop-logo.png",
+      "offer": null,
+      "popups": [],
+      "_note": "Registered for 2026 but did not table on Aug 23."
+    },
+    {
+      "id": "the-sauce",
+      "name": "The Sauce",
+      "owner": "Tyrone Jones",
+      "blurb": "An all-purpose sauce, sweet with a little tang. It goes good on everything.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "linktree",
+          "label": "Shop links",
+          "url": "https://linktr.ee/thesaucebytyronejones"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3568",
+        "alt": "A bottle of The Sauce handed across the table to a smiling guest at Golden Hour Unboxed"
+      },
+      "logo": "/assets/the-sauce-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "thrifty206",
+      "name": "Thrifty206",
+      "owner": "Amanda Marks",
+      "blurb": "Curated vintage jewelry and accessories for collectors and everyday style.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "store",
+          "label": "Shop online",
+          "url": "https://thrifty206.com/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3519",
+        "alt": "Guests shopping the Thrifty206 table at Golden Hour Unboxed"
+      },
+      "logo": "/assets/thrifty206-logo.png",
+      "offer": null,
+      "popups": []
+    },
+    {
+      "id": "ty-design",
+      "name": "TY Design",
+      "owner": "TyResha Jones",
+      "blurb": "Original Black art, decor and paintings.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/tyl80_art"
+        }
+      ],
+      "photo": null,
+      "logo": "/assets/ty-design-logo.png",
+      "offer": null,
+      "popups": [],
+      "_note": "Registered for 2026 but did not table on Aug 23."
+    },
+    {
+      "id": "zara-jo-beauty-supply",
+      "name": "Zara Jo Beauty Supply",
+      "owner": null,
+      "blurb": "A Central District beauty supply built for Black hair care.",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "store",
+          "label": "Shop online",
+          "url": "https://zarajobeautysupply.com/"
+        }
+      ],
+      "photo": {
+        "base": "/photos/holiday-2026/455A3330",
+        "alt": "A shopper at the Zara Jo Beauty Supply table at Golden Hour Unboxed, with hair care products and the Black Roots Coalition hair care drive poster"
+      },
+      "logo": "/assets/zara-jo-beauty-supply-logo.jpg",
+      "offer": null,
+      "popups": [],
+      "_note": "Owner display name not on file. Ask for it in the reply."
+    }
+  ]
+}
