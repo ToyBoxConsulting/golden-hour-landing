@@ -7,7 +7,8 @@
     "popups: [], or a list of { \"date\": \"2026-12-05\", \"time\": \"11am to 4pm\", \"name\": \"Holiday market\", \"place\": \"Crossroads Bellevue\", \"url\": \"https://...\" }. Past dates hide themselves.",
     "photo: { \"base\": \"/photos/holiday-2026/455A3606\" } uses the -800 and -1600 .webp/.jpg set. A vendor's own photo: { \"src\": \"/photos/holiday-2026/vendor-name.jpg\", \"credit\": \"Photo courtesy of ...\" }. No photo: null, and the logo shows instead.",
     "links: type is site, store, instagram, linktree or booking. Tracking tags are added automatically, except to Instagram and Linktree. Set \"utm\": false on a link to skip them.",
-    "This file is public once uploaded. Keep notes neutral, and never put emails, phone numbers or addresses in it."
+    "This file is public once uploaded. Keep notes neutral, and never put emails, phone numbers or addresses in it.",
+    "callout: { kind: \"cyber\" | \"inquire\", tag, text, ends?, after?: { tag, text } }. Checked 2026-11-27: \"cyber\" = a working online store; \"inquire\" = no clear online store, so the card invites people to ask about holiday merchandise. A callout with \"ends\" switches to \"after\" the next day."
   ],
   "campaign": {
     "name": "Shop Our Vendors 2026",
@@ -35,7 +36,17 @@
       },
       "logo": "/assets/abela-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     },
     {
       "id": "ahoy-aura-travels",
@@ -56,7 +67,12 @@
       },
       "logo": "/assets/ahoy-aura-travels-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "inquire",
+        "tag": "Holiday gifts",
+        "text": "Visit them and ask about holiday trips and travel gifts."
+      }
     },
     {
       "id": "blessed-and-thankful",
@@ -77,7 +93,17 @@
       },
       "logo": "/assets/blessed-and-thankful-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     },
     {
       "id": "estique-boutique",
@@ -90,7 +116,12 @@
       "logo": "/assets/e-stique-boutique-logo.jpg",
       "offer": null,
       "popups": [],
-      "_note": "No public shop link on file. Ask for one in the reply. PHOTO NEEDED: Katoya wants a photo for every vendor who tabled; no E'stique frame in the local Converge set (82 frames). Ask Converge (Erik) for the full set, or use the photo E'stique sends."
+      "_note": "No public shop link on file. Ask for one in the reply. PHOTO NEEDED: Katoya wants a photo for every vendor who tabled; no E'stique frame in the local Converge set (82 frames). Ask Converge (Erik) for the full set, or use the photo E'stique sends.",
+      "callout": {
+        "kind": "inquire",
+        "tag": "Holiday gifts",
+        "text": "Look for them this season and ask about holiday merchandise."
+      }
     },
     {
       "id": "jungle-jordan",
@@ -112,7 +143,12 @@
       },
       "logo": "/assets/jungle-jordan-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "inquire",
+        "tag": "Holiday gifts",
+        "text": "Visit them and ask about holiday merchandise."
+      }
     },
     {
       "id": "kays-paint-joint",
@@ -124,7 +160,7 @@
         {
           "type": "store",
           "label": "Shop online",
-          "url": "https://www.kayspaintjoint.com/"
+          "url": "https://www.kayspaintjoint.com/paintkits"
         }
       ],
       "photo": {
@@ -133,7 +169,17 @@
       },
       "logo": "/assets/kay-s-paint-joint-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     },
     {
       "id": "lamecca-arts",
@@ -143,16 +189,21 @@
       "confirmed": true,
       "links": [
         {
-          "type": "booking",
-          "label": "See the portfolio",
-          "url": "https://lamecca.my.canva.site/face-painting-portfolio"
+          "type": "site",
+          "label": "Visit site",
+          "url": "https://lamecca.my.canva.site/"
         }
       ],
       "photo": null,
       "logo": "/assets/lamecca-arts-logo.png",
       "offer": null,
       "popups": [],
-      "_note": "Registered for 2026 but did not table on Aug 23. Portfolio link returned 404 on a 2026-11-16 check; confirm the link in the reply."
+      "_note": "Registered for 2026 but did not table on Aug 23. Old portfolio URL returned 404 on 2026-11-27; site root works (merch examples + contact).",
+      "callout": {
+        "kind": "inquire",
+        "tag": "Holiday gifts",
+        "text": "Visit them and ask about holiday merchandise."
+      }
     },
     {
       "id": "mela-gifts",
@@ -173,7 +224,12 @@
       },
       "logo": "/assets/mela-gifts-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "inquire",
+        "tag": "Holiday gifts",
+        "text": "Send them a message to order a holiday gift basket."
+      }
     },
     {
       "id": "mister-postman",
@@ -194,7 +250,12 @@
       },
       "logo": "/assets/mister-postman-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "inquire",
+        "tag": "Holiday gifts",
+        "text": "Visit them and ask about holiday gifts and services."
+      }
     },
     {
       "id": "noire-essentials-candle-co",
@@ -215,7 +276,17 @@
       },
       "logo": "/assets/noire-essentials-candle-co-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     },
     {
       "id": "swf-seasons-clothing",
@@ -236,7 +307,17 @@
       },
       "logo": "/assets/swf-seasons-clothing-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     },
     {
       "id": "tea-moss-shop",
@@ -255,7 +336,17 @@
       "logo": "/assets/tea-moss-shop-logo.png",
       "offer": null,
       "popups": [],
-      "_note": "Registered for 2026 but did not table on Aug 23."
+      "_note": "Registered for 2026 but did not table on Aug 23.",
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     },
     {
       "id": "the-sauce",
@@ -266,7 +357,7 @@
       "links": [
         {
           "type": "linktree",
-          "label": "Shop links",
+          "label": "Order online",
           "url": "https://linktr.ee/thesaucebytyronejones"
         }
       ],
@@ -276,7 +367,17 @@
       },
       "logo": "/assets/the-sauce-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     },
     {
       "id": "thrifty206",
@@ -297,7 +398,17 @@
       },
       "logo": "/assets/thrifty206-logo.png",
       "offer": null,
-      "popups": []
+      "popups": [],
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     },
     {
       "id": "ty-design",
@@ -316,7 +427,12 @@
       "logo": "/assets/ty-design-logo.png",
       "offer": null,
       "popups": [],
-      "_note": "Registered for 2026 but did not table on Aug 23."
+      "_note": "Registered for 2026 but did not table on Aug 23.",
+      "callout": {
+        "kind": "inquire",
+        "tag": "Holiday gifts",
+        "text": "Visit them and ask about holiday merchandise."
+      }
     },
     {
       "id": "zara-jo-beauty-supply",
@@ -338,7 +454,17 @@
       "logo": "/assets/zara-jo-beauty-supply-logo.jpg",
       "offer": null,
       "popups": [],
-      "_note": "Owner display name not on file. Ask for it in the reply."
+      "_note": "Owner display name not on file. Ask for it in the reply.",
+      "callout": {
+        "kind": "cyber",
+        "tag": "Cyber Monday · Nov 30",
+        "text": "Their online store is open. Order your holiday gifts from home.",
+        "ends": "2026-11-30",
+        "after": {
+          "tag": "Shop online",
+          "text": "Their online store is open. Order your holiday gifts from home."
+        }
+      }
     }
   ]
 }

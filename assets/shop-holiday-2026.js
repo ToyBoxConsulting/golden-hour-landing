@@ -129,6 +129,22 @@
     return box;
   }
 
+  /* callout: { kind: "cyber" | "inquire", text, ends?, after?: { tag, text } }
+     cyber  = the vendor has a clear online store: Cyber Monday tag until "ends", then "after".
+     inquire = no clear online store: invite people to visit and ask about holiday merchandise. */
+  function calloutBlock(c, today) {
+    if (!c || !c.text) return null;
+    var tag = c.tag, text = c.text;
+    if (c.ends && today > c.ends) {
+      if (!c.after) return null;
+      tag = c.after.tag || tag; text = c.after.text || text;
+    }
+    var box = el('div', 'shop-callout is-' + (c.kind || 'inquire'));
+    box.appendChild(el('span', 'shop-tag', tag || (c.kind === 'cyber' ? 'Cyber Monday' : 'Holiday gifts')));
+    box.appendChild(el('p', null, text));
+    return box;
+  }
+
   function popupBlock(popups, today, isSample) {
     var list = (popups || []).filter(function (p) { return p && p.date && p.date >= today; })
       .sort(function (a, b) { return a.date < b.date ? -1 : 1; });
@@ -177,6 +193,7 @@
     if (v.owner) body.appendChild(el('p', 'shop-owner', 'Owner: ' + v.owner));
     if (v.blurb) body.appendChild(el('p', 'shop-blurb', v.blurb));
 
+    var co = calloutBlock(v.callout, ctx.today); if (co) body.appendChild(co);
     var o = offerBlock(v.offer, ctx.today); if (o) body.appendChild(o);
     var pu = popupBlock(v.popups, ctx.today, v._samplePopups); if (pu) body.appendChild(pu);
 
